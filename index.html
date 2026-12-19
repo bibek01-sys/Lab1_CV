@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="CV of Bibek Dhungel, Computer Engineering student.">
+
+    <title>Bibek Dhungel</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .intro {
+            font-size: 14px;
+            letter-spacing: 2px;
+            color: #b8c9d9;
+        }
+
+        .section-heading {
+            color: #243b53;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 22px;
+        }
+
+        .section-heading i {
+            color: #627d98;
+            margin-right: 8px;
+            font-size: 18px;
+        }
+
+        .objective {
+            line-height: 1.8;
+            color: #444;
+            max-width: 65ch;
+        }
+
+        .contact-list p {
+            margin-bottom: 8px;
+        }
+
+        .contact-list i {
+            width: 24px;
+            color: #627d98;
+        }
+
+        .contact-list a {
+            color: #243b53;
+        }
+
+        .project-role {
+            font-style: italic;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .tags {
+            columns: 2;
+            column-gap: 40px;
+        }
+
+        @media screen and (max-width: 600px) {
+
+            .header-content {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .section-heading {
+                font-size: 20px;
+            }
+
+            .tags {
+                columns: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="header-content">
+
+            <div>
+                <p class="intro">CURRICULUM VITAE</p>
+
+                <h1>Bibek Dhungel</h1>
+
+                <p>Computer Engineering Student</p>
+            </div>
+
+            <img src="bibek.jpg"
+                 alt="Portrait of Bibek Dhungel"
+                 style="width: 150px; height: 150px;
+                        border-radius: 50%; object-fit: cover;
+                        object-position: 30% center;
+                        border: 4px solid #627d98;">
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section id="contact-info">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-address-card"></i>
+                Contact
+            </h2>
+
+            <div class="contact-list">
+
+                <p>
+                    <i class="fa-solid fa-user"></i>
+                    Bibek Dhungel
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:dhungelbibek13@gmail.com">
+                        dhungelbibek13@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+9779864150991">
+                        9864150991
+                    </a>
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Chhetrapati, Kathmandu
+                </p>
+
+            </div>
+
+        </section>
+
+        <section id="objective">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-bullseye"></i>
+                Career Objective
+            </h2>
+
+            <p class="objective">
+                I am currently pursuing Computer Engineering at
+                Sagarmatha Engineering College. I enjoy exploring
+                programming, Artificial Intelligence and Machine
+                Learning. I want to gain practical experience,
+                improve my technical skills and work on projects
+                that solve real-world problems.
+            </p>
+
+        </section>
+
+        <section id="education">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Education
+            </h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Institution</th>
+                            <th>Level</th>
+                            <th>Year</th>
+                            <th>Major Subject</th>
+                            <th>GPA</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Sagarmatha Engineering College</td>
+                            <td>Bachelor</td>
+                            <td>2028 (Expected)</td>
+                            <td>Computer Engineering</td>
+                            <td>TBD</td>
+                        </tr>
+
+                        <tr>
+                            <td>National School of Sciences</td>
+                            <td>+2</td>
+                            <td>2024</td>
+                            <td>Computer Science</td>
+                            <td>3.71</td>
+                        </tr>
+
+                        <tr>
+                            <td>Om Education Academy</td>
+                            <td>SEE</td>
+                            <td>2022</td>
+                            <td>General Education</td>
+                            <td>3.45</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <section id="skills">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-code"></i>
+                Skills
+            </h2>
+
+            <ol class="tags">
+                <li>C</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>Git and GitHub</li>
+                <li>Flutter and Dart</li>
+                <li>Designing</li>
+            </ol>
+
+        </section>
+
+        <section id="projects">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-laptop-code"></i>
+                Projects & Experience
+            </h2>
+
+            <dl>
+
+                <dt>Dawaidata</dt>
+
+                <dd>
+                    <p>
+                        A medicine OCR and tracking project that
+                        extracts medicine information from images
+                        and organizes it for easy access.
+                    </p>
+
+                    <p class="project-role">
+                        Role: Project Contributor
+                    </p>
+                </dd>
+
+
+                <dt>AI Sports Article Generator</dt>
+
+                <dd>
+                    <p>
+                        An AI-based project developed during
+                        IIMS Hackathon 2024 to generate articles
+                        related to sports.
+                    </p>
+
+                    <p class="project-role">
+                        Role: Project Contributor
+                    </p>
+                </dd>
+
+
+                <dt>Interactive 3D Viewing System</dt>
+
+                <dd>
+                    <p>
+                        A computer graphics project developed
+                        using C++ and OpenGL to view and interact
+                        with 3D objects.
+                    </p>
+
+                    <p class="project-role">
+                        Role: Developer
+                    </p>
+                </dd>
+
+            </dl>
+
+        </section>
+
+        <section id="achievements">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-trophy"></i>
+                Achievements
+            </h2>
+
+            <ul>
+                <li>Secured a Top 10 position in IIMS Hackathon 2024.</li>
+                <li>Participated in Hack for Nepal 2024.</li>
+            </ul>
+
+        </section>
+
+        <section id="hobbies">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-book-open"></i>
+                Hobbies & Interests
+            </h2>
+
+            <ul class="tags">
+                <li>Reading books</li>
+                <li>Exploring new technologies</li>
+                <li>Working on practical projects</li>
+                <li>Learning about AI and ML</li>
+            </ul>
+
+        </section>
+
+        <section id="languages">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-language"></i>
+                Languages
+            </h2>
+
+            <ul class="tags">
+                <li>English</li>
+                <li>Nepali</li>
+                <li>Hindi</li>
+            </ul>
+
+        </section>
+
+        <section id="response-form">
+
+            <h2 class="section-heading">
+                <i class="fa-solid fa-paper-plane"></i>
+               Contact Me
+            </h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Name</label>
+
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+
+
+                <label for="email">Email</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+
+                <label for="phone">Phone Number</label>
+
+                <input type="tel"
+                       id="phone"
+                       name="phone"
+                       placeholder="Enter your phone number">
+
+
+                <label for="message">Message</label>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          placeholder="Write your message..."
+                          required></textarea>
+
+
+                <button type="submit">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Send Message
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>&copy; 2026 Bibek Dhungel</p>
+
+    </footer>
+
+</body>
+</html>
